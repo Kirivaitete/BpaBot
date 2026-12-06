@@ -1,9 +1,35 @@
 {
-  "name": "bpabot",
+  "name": "nightcore-mizo-bot",
+  "version": "1.6.0",
+  "description": "nightcore_mizo - WhatsApp bot (Baileys + Gemini AI) | Mizo quiz, games, sticker, group tools",
   "main": "index.js",
-  "scripts": { "start": "node index.js" },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "gemini",
+    "mizo"
+  ],
+  "author": "Bawihpuia",
+  "license": "MIT",
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.7.0",
+    "@google/genai": "^1.0.0",
+    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "axios": "^1.7.0",
+    "btch-downloader": "latest",
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.10.0",
+    "node-webpmux": "^3.2.0",
     "pino": "^9.0.0"
+  },
+  "optionalDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "ffmpeg-static": "^5.2.0"
   }
 }
